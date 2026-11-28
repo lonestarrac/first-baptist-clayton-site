@@ -28,6 +28,26 @@
   },
   "sameAs": ["https://www.facebook.com/firstbaptistclayton1909"]
 }</script>
+<style>
+.home-photo-hero { min-height: 650px; display: flex; align-items: center; text-align: left; padding: 90px 0; }
+.home-photo-hero .hero-photo { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center 42%; }
+.home-photo-hero::before { z-index: 1; background: linear-gradient(90deg,rgba(5,7,12,.90) 0%,rgba(5,7,12,.78) 30%,rgba(5,7,12,.18) 72%); }
+.home-photo-hero::after { display: none; }
+.home-photo-hero .container { z-index: 2; width: 100%; }
+.home-photo-hero h1 { max-width: 620px; }
+.home-photo-hero p.lead { margin: 20px 0 30px; max-width: 470px; color: #fff; }
+.home-photo-hero .actions { justify-content: flex-start; }
+.home-photo-hero .actions .btn { color: #fff !important; }
+.home-photo-hero .badge-mark { display: none; }
+.home-photo-hero .eyebrow { color: #fff; }
+@media(max-width: 600px) {
+.home-photo-hero { min-height: 720px; align-items: flex-end; padding: 300px 0 46px; }
+.home-photo-hero .hero-photo { object-position: 64% top; }
+.home-photo-hero::before { background: linear-gradient(0deg,rgba(5,7,12,.98),rgba(5,7,12,.87) 38%,rgba(5,7,12,.08) 85%); }
+.home-photo-hero .actions { gap: 12px; }
+.home-photo-hero .actions .btn { padding: 14px 20px; }
+}
+</style>
 </head>
 <body>
 <header class="site-header">
@@ -45,7 +65,7 @@
   </div>
 </header>
 
-<section class="hero"><div class="container">
+<section class="hero home-photo-hero"><img class="hero-photo" src="/front-cover.jpg" alt="A speaker sharing a message at First Baptist Clayton" fetchpriority="high"><div class="container">
 <div class="badge-mark"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 3v18M6 8h12"/></svg></div>
 <div class="eyebrow">First Baptist Clayton</div>
 <h1>Let's Follow Jesus<br>Together.</h1>
