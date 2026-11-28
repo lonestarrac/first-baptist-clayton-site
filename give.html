@@ -27,6 +27,17 @@
   },
   "sameAs": ["https://www.facebook.com/firstbaptistclayton1909"]
 }</script>
+<style>
+.church-photo { margin: 0; min-width: 0; }
+.church-photo img { width: 100%; height: auto; aspect-ratio: 2048 / 1366; object-fit: cover; border-radius: 4px; }
+.church-photo figcaption { color: #bdbdc5; font-size: .95rem; padding-top: 12px; line-height: 1.5; }
+.church-photo-row { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 24px; }
+.church-photo-pair { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 24px; }
+.church-page-photos { margin-bottom: 48px; }
+.church-life-section { padding: 64px 0 72px; background: var(--black-soft); border-block: 1px solid var(--border-light); }
+.church-life-section .section-head { margin-bottom: 32px; }
+@media(max-width: 650px) { .church-photo-row,.church-photo-pair { grid-template-columns: 1fr; gap: 28px; } .church-life-section { padding: 48px 0; } }
+</style>
 </head>
 <body>
 <header class="site-header">
@@ -52,7 +63,7 @@
 <p>&ldquo;God is the source of all blessings, temporal and spiritual; all that we have and are we owe to Him.&rdquo; We give cheerfully, regularly, and generously as an act of worship and stewardship.</p>
 <p><a href="https://give.tithe.ly/?formId=f91c11a3-8db0-4638-822c-6d08c76e7579" class="btn">Give Online (Tithe.ly)</a></p>
 <p style="margin-top:30px;color:var(--muted);font-size:.9rem;">You can also give in person during any Sunday service, or by mail to 309 Pine St, Clayton, OK 74536.</p>
-</div></section>
+<div class="church-page-photos "><figure class="church-photo"><img src="/church-community.jpg" alt="People sharing food and fellowship at an outdoor church gathering" width="2048" height="1366" loading="lazy" decoding="async"><figcaption>Sharing life with our community</figcaption></figure></div></div></section>
 <footer class="site-footer">
   <div class="container">
     <div class="foot-top">

@@ -47,6 +47,17 @@
 .home-photo-hero .actions .btn { padding: 14px 20px; }
 }
 </style>
+<style>
+.church-photo { margin: 0; min-width: 0; }
+.church-photo img { width: 100%; height: auto; aspect-ratio: 2048 / 1366; object-fit: cover; border-radius: 4px; }
+.church-photo figcaption { color: #bdbdc5; font-size: .95rem; padding-top: 12px; line-height: 1.5; }
+.church-photo-row { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 24px; }
+.church-photo-pair { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 24px; }
+.church-page-photos { margin-bottom: 48px; }
+.church-life-section { padding: 64px 0 72px; background: var(--black-soft); border-block: 1px solid var(--border-light); }
+.church-life-section .section-head { margin-bottom: 32px; }
+@media(max-width: 650px) { .church-photo-row,.church-photo-pair { grid-template-columns: 1fr; gap: 28px; } .church-life-section { padding: 48px 0; } }
+</style>
 </head>
 <body>
 <header class="site-header">
@@ -90,6 +101,7 @@
 <p style="text-align:center;margin-top:36px;"><a href="contact.html" class="btn">Plan Your Visit</a></p>
 </div></section>
 
+<section class="church-life-section" aria-labelledby="church-life-heading"><div class="container"><div class="section-head"><h2 id="church-life-heading">Life at First Baptist Clayton</h2><p>Following Jesus together, across generations.</p></div><div class="church-photo-row"><figure class="church-photo"><img src="/church-1.jpg" alt="Families gathered together during a church service" width="2048" height="1366" loading="lazy" decoding="async"><figcaption>Worship across generations</figcaption></figure><figure class="church-photo"><img src="/church-3.jpg" alt="People smiling and greeting one another at church" width="2048" height="1366" loading="lazy" decoding="async"><figcaption>A place to connect</figcaption></figure><figure class="church-photo"><img src="/church-6.jpg" alt="Musicians leading worship on the church stage" width="2048" height="1366" loading="lazy" decoding="async"><figcaption>Worship together</figcaption></figure></div></div></section>
 <section class="about-strip"><div class="container">
 <div class="quote-mark">&ldquo;</div>
 <div class="tag-line">No Matter Your Age</div>

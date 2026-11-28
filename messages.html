@@ -27,6 +27,17 @@
   },
   "sameAs": ["https://www.facebook.com/firstbaptistclayton1909"]
 }</script>
+<style>
+.church-photo { margin: 0; min-width: 0; }
+.church-photo img { width: 100%; height: auto; aspect-ratio: 2048 / 1366; object-fit: cover; border-radius: 4px; }
+.church-photo figcaption { color: #bdbdc5; font-size: .95rem; padding-top: 12px; line-height: 1.5; }
+.church-photo-row { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 24px; }
+.church-photo-pair { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 24px; }
+.church-page-photos { margin-bottom: 48px; }
+.church-life-section { padding: 64px 0 72px; background: var(--black-soft); border-block: 1px solid var(--border-light); }
+.church-life-section .section-head { margin-bottom: 32px; }
+@media(max-width: 650px) { .church-photo-row,.church-photo-pair { grid-template-columns: 1fr; gap: 28px; } .church-life-section { padding: 48px 0; } }
+</style>
 </head>
 <body>
 <header class="site-header">
@@ -48,6 +59,7 @@
 <p>Catch up on recent messages from First Baptist Clayton.</p>
 </div></section>
 <section class="content"><div class="container narrow">
+<div class="church-page-photos church-photo-pair"><figure class="church-photo"><img src="/church-5.jpg" alt="A speaker addressing the congregation during a service" width="2048" height="1366" loading="lazy" decoding="async"><figcaption>Gathering around God’s Word</figcaption></figure><figure class="church-photo"><img src="/church-9.jpg" alt="A speaker sharing a message with the congregation" width="2048" height="1366" loading="lazy" decoding="async"><figcaption>Faith shared in community</figcaption></figure></div>
 <div class="callout">
 <h3>Coming soon</h3>
 <p>We're setting up our online message archive. In the meantime, follow us on <a href="https://www.facebook.com/firstbaptistclayton1909" target="_blank" rel="noopener">Facebook</a> for the latest sermons and updates, or reach out to us at <a href="mailto:fbcclayton309@gmail.com">fbcclayton309@gmail.com</a> for a recording of a recent message.</p>
