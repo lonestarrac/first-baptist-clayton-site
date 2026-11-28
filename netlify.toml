@@ -6,3 +6,8 @@
   [headers.values]
     X-Frame-Options = "SAMEORIGIN"
     X-Content-Type-Options = "nosniff"
+
+[[redirects]]
+  from = "/pastor-search"
+  to = "/pastor-search.html"
+  status = 200
